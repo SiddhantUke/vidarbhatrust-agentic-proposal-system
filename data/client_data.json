@@ -1,0 +1,154 @@
+{
+    "client_rfq": {
+        "branches": 12,
+        "compliance": [
+            "Data stays within India",
+            "Human review before any customer-facing output"
+        ],
+        "evaluation_criteria": [
+            "Relevant past work with banks or co-operative banks",
+            "Clear delivery plan and timeline",
+            "Transparent pricing with GST breakup",
+            "Support and maintenance terms",
+            "Data security and compliance approach"
+        ],
+        "from": "Co-operative Bank",
+        "id": "RFQ-2026-001",
+        "need": "Loan document processing automation for 12 branches plus a customer support chatbot",
+        "reply_within_days": 7,
+        "requirements": [
+            "Extract and validate KYC and loan document fields",
+            "Route low-confidence documents to officer review",
+            "Answer customer queries only from approved help articles",
+            "Show citation with every chatbot answer",
+            "Escalate unresolved queries to human support",
+            "Maintain audit trail for documents and conversations"
+        ],
+        "services_requested": [
+            "doc-automation",
+            "ai-chatbot"
+        ]
+    },
+    "company": {
+        "business": "IT and software services for banks and co-operative banks",
+        "location": "Amravati, Maharashtra",
+        "name": "VidarbhaTrust Solutions",
+        "owner": "James",
+        "service_areas": [
+            "Document processing automation",
+            "AI chatbot for bank customer support",
+            "Software support and maintenance"
+        ]
+    },
+    "past_proposals": [
+        {
+            "branches": 8,
+            "client_type": "Co-operative bank",
+            "delivery_weeks": 6,
+            "id": "PP-1",
+            "outcome": "Won",
+            "region": "Vidarbha, Maharashtra",
+            "scope": "KYC and loan document processing for branch operations",
+            "services": [
+                "doc-automation"
+            ]
+        },
+        {
+            "branches": 5,
+            "client_type": "Co-operative bank",
+            "delivery_weeks": 5,
+            "id": "PP-2",
+            "outcome": "Won",
+            "region": "Vidarbha, Maharashtra",
+            "scope": "Customer support chatbot based on approved help articles",
+            "services": [
+                "ai-chatbot"
+            ]
+        },
+        {
+            "branches": 10,
+            "client_type": "Co-operative bank",
+            "delivery_weeks": 8,
+            "id": "PP-3",
+            "outcome": "Won",
+            "region": "Vidarbha, Maharashtra",
+            "scope": "Document processing automation with annual support and maintenance",
+            "services": [
+                "doc-automation",
+                "support-amc"
+            ]
+        }
+    ],
+    "rate_card": {
+        "currency": "INR",
+        "gst_percent": 18,
+        "notes": [
+            "Pricing is calculated from effort and the rate card only",
+            "GST is applied on the base amount",
+            "Travel outside Amravati is charged at actuals with prior approval"
+        ],
+        "payment_terms": [
+            "40 percent advance on work order",
+            "40 percent on delivery and acceptance",
+            "20 percent after go-live support period"
+        ],
+        "person_day_rate_inr": 8000
+    },
+    "services": [
+        {
+            "covers": "KYC and loan document extraction, validation, and summary drafting",
+            "deliverables": [
+                "Document upload and classification workflow",
+                "KYC and loan document field extraction",
+                "Validation rules with exception queue",
+                "Officer review screen before final submission",
+                "Audit trail for every processed document"
+            ],
+            "effort_person_days_per_branch": 4,
+            "id": "doc-automation",
+            "inputs_required": [
+                "Document types and formats",
+                "Validation rules",
+                "Branch-wise document volume"
+            ],
+            "name": "Document Processing Automation"
+        },
+        {
+            "covers": "Customer support chatbot answering from bank help articles with citations",
+            "deliverables": [
+                "Chatbot trained on approved bank help articles",
+                "Citation shown with every answer",
+                "Escalation to human support when confidence is low",
+                "Conversation history and feedback capture",
+                "Admin screen to update help articles"
+            ],
+            "effort_person_days_per_branch": 3,
+            "id": "ai-chatbot",
+            "inputs_required": [
+                "Approved help articles and FAQs",
+                "Escalation contact details",
+                "Supported languages"
+            ],
+            "name": "AI Chatbot for Bank Customer Support"
+        },
+        {
+            "covers": "Annual maintenance, SLA support tiers, and minor enhancements",
+            "deliverables": [
+                "Incident logging and resolution tracking",
+                "SLA-based response and resolution targets",
+                "Monthly support report",
+                "Minor enhancements within agreed scope",
+                "Backup and health-check assistance"
+            ],
+            "effort_person_days_per_branch": 1,
+            "id": "support-amc",
+            "inputs_required": [
+                "Application and server details",
+                "Support hours and escalation matrix",
+                "Current open issue list"
+            ],
+            "name": "Software Support and Maintenance (AMC)"
+        }
+    ],
+    "update_note": "Update these values with James's current business data when available. Code structure remains the same; only values change."
+}
