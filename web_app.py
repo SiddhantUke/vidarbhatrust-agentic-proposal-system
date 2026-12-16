@@ -157,15 +157,31 @@ button:disabled { background:#8aa79a; cursor:wait; }
 .success { color:var(--green); font-weight:800; }
 a.download { display:inline-block; margin-top:16px; padding:13px 20px; border-radius:10px; background:var(--green); color:white; text-decoration:none; font-weight:800; }
 footer { text-align:center; color:var(--muted); padding:18px; font-size:14px; }
+.topbar { display:flex; justify-content:space-between; align-items:center; padding:14px 4px 20px; }
+.logo { font-weight:900; font-size:20px; color:var(--green); }
+.logo span { color:var(--ink); }
+.navlinks { display:flex; gap:18px; font-weight:700; color:var(--muted); font-size:14px; }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:14px; margin-top:26px; }
+.stat { background:rgba(255,255,255,.13); border:1px solid rgba(255,255,255,.3); border-radius:14px; padding:16px; }
+.stat strong { display:block; font-size:26px; }
+.stat small { opacity:.88; }
+.flow { display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-weight:800; color:var(--green); }
+.flow span { background:#e7f0ea; border:1px solid var(--line); padding:9px 12px; border-radius:999px; }
+.flow i { color:var(--muted); font-style:normal; }
+table { width:100%; border-collapse:collapse; margin-top:10px; }
+th, td { text-align:left; padding:12px; border-bottom:1px solid var(--line); }
+th { color:var(--green); }
 @media (max-width:640px) { h1{font-size:30px} .hero{padding:28px 22px} }
 </style>
 </head>
 <body>
 <main>
+<div class="topbar"><div class="logo">Vidarbha<span>Trust</span> Solutions</div><nav class="navlinks"><span>Services</span><span>Workflow</span><span>Pricing</span><span>Approval</span></nav></div>
 <header class="hero">
 <div class="eyebrow">VidarbhaTrust Solutions · Amravati</div>
 <h1>Agentic Proposal System</h1>
 <p class="caption">Groq handles language. Fixed rules handle numbers. James handles approval.</p>
+<div class="stats"><div class="stat"><strong>8</strong><small>Specialized agents</small></div><div class="stat"><strong>17</strong><small>Verification checks</small></div><div class="stat"><strong>100%</strong><small>Rule-based pricing</small></div><div class="stat"><strong>1</strong><small>Human approval gate</small></div></div>
 <div class="badges"><span class="badge">Bank RFQ intake</span><span class="badge">Verified pricing</span><span class="badge">Human approval</span><span class="badge">Final packet download</span></div>
 </header>
 
@@ -213,6 +229,24 @@ footer { text-align:center; color:var(--muted); padding:18px; font-size:14px; }
 </div>
 <p><strong>Backend flow:</strong> RFQ message or bank details → Intake → Retrieval → Solution → Pricing → Proposal → Verification → Groq drafting → James approval → Final proposal packet download.</p>
 <p><strong>Security rule:</strong> The Groq API key stays only in environment variables. It is never stored in code, shown in the frontend, or included in the final packet.</p>
+</section>
+
+<section class="card">
+<h2>Services and rate card</h2>
+<p>Every proposal is priced from this fixed catalog. Effort scales with branch count; the rate never changes inside a proposal.</p>
+<table>
+<tr><th>Service</th><th>What it covers</th><th>Effort per branch</th></tr>
+<tr><td><strong>Document Processing Automation</strong></td><td>KYC and loan document extraction, validation, and summary drafting</td><td>4 person-days</td></tr>
+<tr><td><strong>AI Chatbot for Bank Customer Support</strong></td><td>Customer support answers from bank help articles with citations</td><td>3 person-days</td></tr>
+<tr><td><strong>Software Support and Maintenance (AMC)</strong></td><td>Annual maintenance, SLA support tiers, and minor enhancements</td><td>1 person-day</td></tr>
+</table>
+<p><strong>Rate card:</strong> INR 8,000 per person-day + 18% GST. Example: 15 branches with document automation and chatbot = 105 person-days = INR 991,200 total.</p>
+</section>
+
+<section class="card">
+<h2>Proposal workflow</h2>
+<div class="flow"><span>RFQ Intake</span><i>→</i><span>Retrieval</span><i>→</i><span>Solution</span><i>→</i><span>Pricing</span><i>→</i><span>Drafting</span><i>→</i><span>Verification</span><i>→</i><span>James Approval</span><i>→</i><span>Final Packet</span></div>
+<p>Nothing reaches the client until verification passes and James approves. Every amount traces back to the catalog and rate card above.</p>
 </section>
 
 <section class="card">
