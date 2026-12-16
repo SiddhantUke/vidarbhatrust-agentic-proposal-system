@@ -245,10 +245,10 @@ Western Co-operative Bank</textarea>
 <section class="card">
 <h2>Enter bank details</h2>
 <label>RFQ id</label><input id="rfqId" value="RFQ-2026-004">
-<label>Bank name</label><input id="clientName">
+<label>Bank name</label><input id="clientName" value="Western Co-operative Bank">
 <label>Requirement</label>
 <textarea id="need" rows="3">Document processing automation for KYC and loan documents, along with a customer support chatbot that answers from bank help articles with citations for all branches.</textarea>
-<label>Number of branches</label><input id="branches" type="number" min="1" value="12">
+<label>Number of branches</label><input id="branches" type="number" min="1" value="15">
 <label>Services</label>
 <select id="services" multiple size="3"></select>
 <label>Reply within days</label><input id="replyDays" type="number" min="1" value="7">
@@ -365,6 +365,7 @@ async function loadServices() {
     const option = document.createElement("option");
     option.value = service.id;
     option.textContent = service.name;
+    option.selected = ["doc-automation", "ai-chatbot"].includes(service.id);
     select.appendChild(option);
   });
 }
